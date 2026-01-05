@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { Header } from "./components/Header";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -24,10 +25,30 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className="antialiased">
+        <Header />
         {children}
+        <footer
+          className="py-5 px-5 flex flex-col gap-5 items-center justify-center"
+          style={{
+            background: "linear-gradient(90deg, #FFFFFF 0%, #BDBFC3 100%)",
+          }}
+        >
+          <picture>
+            <source
+              media="(min-width: 768px)"
+              srcSet="/footer-logos.desktop.png"
+            />
+            <img
+              src="/footer-logos.png"
+              className="max-w-[1056px] w-full"
+              alt="Footer Logos"
+            />
+          </picture>
+          <p className="text-center text-[#5B6977] text-[16px] leading-[100%]">
+            2005-2024 © Legal Blockchain Commission. All Right Reserved.
+          </p>
+        </footer>
       </body>
     </html>
   );
