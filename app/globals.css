@@ -18,12 +18,51 @@
 
 html {
   scroll-behavior: smooth;
+  height: 100%;
 }
 
 body {
+  background-color: black;
   font-family: "Almarena Neue", Arial, Helvetica, sans-serif;
-  background: #000000;
+  min-height: 100vh;
+  height: auto;
+  position: relative;
   color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 10% 5%, #16233f 0%, transparent 40%),
+    radial-gradient(circle at 120% 50%, #16233f 0%, transparent 30%),
+    radial-gradient(circle at -20% 95%, #16233f 0%, transparent 30%), black;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  z-index: -1;
+  pointer-events: none;
+}
+
+@media (min-width: 769px) and (hover: hover) {
+  body::before {
+    position: fixed;
+  }
+}
+
+@media (max-width: 768px) {
+  body::before {
+    position: absolute;
+    background: radial-gradient(circle at 10% 5%, #16233f 0%, transparent 10%),
+      radial-gradient(circle at 120% 50%, #16233f 0%, transparent 10%),
+      radial-gradient(circle at -20% 95%, #16233f 0%, transparent 15%), black;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
 }
 
 .text-gradient {
@@ -43,7 +82,7 @@ body {
 }
 
 .text-gradient-legal {
-  background: linear-gradient(90deg, #FFFFFF 0%, #82898B 131.61%);
+  background: linear-gradient(90deg, #ffffff 0%, #82898b 131.61%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -51,7 +90,7 @@ body {
 }
 
 .bg-gradient-legal {
-  background: linear-gradient(90deg, #82898B 0%, #FFFFFF 50.96%, #82898B 100%);
+  background: linear-gradient(90deg, #82898b 0%, #ffffff 50.96%, #82898b 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -59,7 +98,12 @@ body {
 }
 
 .bg-gradient-feedback {
-  background: linear-gradient(160deg, #82898b 42.44%, #fff 47.9%, #82898b 54.62%);
+  background: linear-gradient(
+    160deg,
+    #82898b 42.44%,
+    #fff 47.9%,
+    #82898b 54.62%
+  );
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
