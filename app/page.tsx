@@ -28,7 +28,10 @@ export default function Home() {
                 services/exchanges, etc.).
               </p>
             </div>
-            <img src="/intro-banner.png" className="max-w-[590px] max-lg:self-center max-lg:h-[360px]" />
+            <img
+              src="/intro-banner.png"
+              className="max-w-[590px] max-lg:self-center max-lg:h-[360px]"
+            />
           </div>
         </section>
 
@@ -1169,7 +1172,7 @@ export default function Home() {
                 victimized by fraudsters.
               </p>
               <div className="flex flex-col gap-3">
-                <a href="tel:+1234567890" className="flex items-center gap-2">
+                <a href="tel:+447418379719" className="flex items-center gap-2">
                   <svg
                     className="shrink-0"
                     width="20"
@@ -1193,7 +1196,7 @@ export default function Home() {
                     />
                   </svg>
                   <span className="bg-gradient-legal leading-[100%]">
-                    +1 (234) 567-890
+                    +447418379719
                   </span>
                 </a>
                 <a
