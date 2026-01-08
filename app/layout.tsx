@@ -71,7 +71,7 @@ export default function RootLayout({
             />
           </picture>
           <p className="text-center text-[#5B6977] text-[16px] leading-[100%]">
-            2005-2024 © Legal Blockchain Commission. All Right Reserved.
+            2005-2027 © Legal Blockchain Commission. All Right Reserved.
           </p>
         </footer>
       </body>
