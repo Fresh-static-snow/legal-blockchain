@@ -25,7 +25,7 @@ export default function ContactForm() {
 
       setTimeout(() => {
         setSuccess(false);
-      }, 1000);
+      }, 2000);
     } catch (error) {
       setError("Failed to send message. Please try again.");
     }
